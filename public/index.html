@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Print Portal — Order Prints Online</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">Print Portal</a><a href="/admin.html">Admin</a></div></header>
+<main class="wrap">
+  <section class="hero"><p class="eyebrow">PRINTING MADE SIMPLE</p><h1>Upload. Choose. Order.</h1><p>Send your PDF and submit a print request. The shop will confirm the final price.</p></section>
+  <section class="panel">
+    <h2>Place a print order</h2>
+    <form id="orderForm">
+      <label>Full name<input name="customerName" required maxlength="120" placeholder="Your name"></label>
+      <label>Phone number<input name="phone" required inputmode="tel" placeholder="10-digit phone number"></label>
+      <label>Email (optional)<input name="email" type="email" placeholder="you@example.com"></label>
+      <div class="grid">
+        <label>Paper size<select name="paperSize"><option value="A4">A4</option><option value="A3">A3</option></select></label>
+        <label>Print type<select name="printType"><option value="bw">Black & white</option><option value="color">Colour</option></select></label>
+        <label>Sides<select name="sides"><option value="single">Single-sided</option><option value="double">Double-sided</option></select></label>
+        <label>Copies<input name="copies" type="number" min="1" max="100" value="1" required></label>
+      </div>
+      <label>PDF file<input name="pdf" type="file" accept="application/pdf,.pdf" required></label>
+      <label>Notes (optional)<textarea name="notes" rows="3" maxlength="1000" placeholder="Any instructions"></textarea></label>
+      <button id="submitBtn" type="submit">Submit print request</button>
+      <p id="message" class="message" role="status"></p>
+    </form>
+  </section>
+  <p class="small">Submitting a request does not mean printing has started. The shop will contact you to confirm price and availability.</p>
+</main>
+<footer class="wrap small">Print Portal</footer>
+<script src="/config.js"></script><script src="/app.js"></script>
+</body></html>
